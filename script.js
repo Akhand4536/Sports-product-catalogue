@@ -1,6 +1,6 @@
 // IMPORTANT: Replace the placeholder below with your WhatsApp number.
  // Use country code + number, without +, spaces or dashes. Example for India: 919876543210
-const WHATSAPP_NUMBER = "REPLACE_WITH_YOUR_NUMBER";
+const WHATSAPP_NUMBER = "919026791057";
 
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
